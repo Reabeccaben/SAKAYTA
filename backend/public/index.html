@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SAKAYTA | Pickup Request Management</title>
+
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="brand">
+            <h1>SAKAYTA</h1>
+            <p>Pickup Request Management</p>
+        </div>
+
+        <button id="logoutBtn"
+                class="btn btn-outline"
+                hidden>
+            Logout
+        </button>
+
+    </header>
+
+    <main class="container">
+
+        <!-- LOGIN SECTION -->
+
+        <section id="loginSection" class="login-panel">
+
+            <span class="eyebrow">
+                PASSENGER PORTAL
+            </span>
+
+            <h2>Welcome to SAKAYTA</h2>
+
+            <p class="description">
+                Sign in to view your pickup requests.
+            </p>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           autocomplete="email"
+                           required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <input type="password"
+                           id="password"
+                           name="password"
+                           placeholder="Enter your password"
+                           autocomplete="current-password"
+                           required>
+
+                </div>
+
+                <button type="submit"
+                        id="loginBtn"
+                        class="btn btn-primary full-width">
+
+                    Sign In
+
+                </button>
+
+                <p id="loginMessage"
+                   class="message"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- PICKUP REQUEST SECTION -->
+
+        <section id="dashboardSection"
+                 class="panel"
+                 hidden>
+
+            <div class="panel-header">
+
+                <div>
+
+                    <span class="eyebrow">
+                        PASSENGER DASHBOARD
+                    </span>
+
+                    <h2 id="welcomeName">
+                        Welcome, Passenger
+                    </h2>
+
+                    <p class="description">
+                        View your personal pickup requests.
+                    </p>
+
+                </div>
+
+                <button id="refreshBtn"
+                        class="btn btn-primary">
+
+                    Refresh Records
+
+                </button>
+
+            </div>
+
+            <p id="message"
+               class="message"
+               role="status"
+               aria-live="polite"></p>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Request ID</th>
+                            <th>Trip ID</th>
+                            <th>Passenger ID</th>
+                            <th>Pickup Address</th>
+                            <th>Seats</th>
+                            <th>Status</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="requestRows"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            SAKAYTA Transport Management System
+        </p>
+
+        <p>
+            Secure REST API Integration
+        </p>
+
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+
+</body>
+
+</html>
